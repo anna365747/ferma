@@ -73,6 +73,13 @@ export const dailyCards = {
     ,["角色", "juésè", "персонаж, роль", "你最喜欢哪个角色？", "🎭"]
     ,["语气", "yǔqì", "тон речи", "听她的语气，她好像很高兴。", "🎧"]
     ,["细节", "xìjié", "деталь", "请找出故事里的三个细节。", "🔍"]
+    ,["台词", "táicí", "реплика, текст роли", "请听台词，猜一猜是谁说的。", "💬"]
+    ,["表情", "biǎoqíng", "выражение лица", "她的表情看起来很开心。", "🙂"]
+    ,["动作", "dòngzuò", "действие, движение", "看他的动作，选择正确的图片。", "🏃"]
+    ,["背景", "bèijǐng", "фон; предыстория", "故事的背景是一所学校。", "🏫"]
+    ,["猜测", "cāicè", "предполагать, догадка", "先看画面，再猜测结尾。", "🔮"]
+    ,["情节", "qíngjié", "сюжет", "这个电影的情节很有意思。", "🎞️"]
+    ,["主题", "zhǔtí", "тема", "这篇故事的主题是什么？", "🎯"]
   ],
   en: [
     ["worthwhile", "/ˌwɜːθˈwaɪl/", "стоящий усилий", "Learning a language is worthwhile.", "🌱"],
@@ -146,6 +153,13 @@ export const dailyCards = {
     ,["dialogue", "/ˈdaɪəlɒɡ/", "диалог", "Listen to the dialogue and identify the speakers.", "💬"]
     ,["subtitle", "/ˈsʌbtaɪtəl/", "субтитр", "Watch once without subtitles.", "📺"]
     ,["soundtrack", "/ˈsaʊndtræk/", "звуковая дорожка", "The soundtrack creates a tense mood.", "🎵"]
+    ,["plot", "/plɒt/", "сюжет", "The plot becomes clearer in the final scene.", "🎞️"]
+    ,["clue", "/kluː/", "подсказка, улика", "The picture contains an important clue.", "🔎"]
+    ,["reaction", "/riˈækʃən/", "реакция", "Describe the character's reaction.", "😮"]
+    ,["conflict", "/ˈkɒnflɪkt/", "конфликт", "The dialogue reveals the main conflict.", "⚡"]
+    ,["resolve", "/rɪˈzɒlv/", "разрешать проблему", "The characters resolve the problem together.", "✅"]
+    ,["audience", "/ˈɔːdiəns/", "аудитория, зрители", "The scene surprises the audience.", "👥"]
+    ,["visual", "/ˈvɪʒuəl/", "визуальный образ", "Use one visual for each new word.", "🖼️"]
   ]
 } as const;
 
@@ -459,19 +473,50 @@ export const november23Tasks = {
   en: ["Watch one BBC Office English episode and match six phrases to the speakers and intentions.","Read and listen to a Storyteller B1 story, then arrange six illustrated events in order.","Complete the pre-listening task for a Randall story, listen once and correct your predictions.","Choose a Sony Pictures clip and make a storyboard with six frames and one subtitle per frame.","Watch the same clip with and without subtitles; note five details you missed the first time.","Write a 120-word review describing the setting, dialogue, soundtrack and one character's motive."]
 } as const;
 
-export const catalogUpdated = "23 ноября 2026";
+export const november30Words = {
+  zh: [
+    ["台词","táicí","реплика, текст роли","💬"],["表情","biǎoqíng","выражение лица","🙂"],["动作","dòngzuò","действие, движение","🏃"],["背景","bèijǐng","фон; предыстория","🏫"],["猜测","cāicè","предполагать, догадка","🔮"],["情节","qíngjié","сюжет","🎞️"],["主题","zhǔtí","тема","🎯"],["线索","xiànsuǒ","подсказка, ключ к разгадке","🔎"],["感受","gǎnshòu","ощущение, впечатление","💭"],["结尾","jiéwěi","концовка","🏁"]
+  ],
+  en: [
+    ["plot","/plɒt/","сюжет","🎞️"],["clue","/kluː/","подсказка, улика","🔎"],["reaction","/riˈækʃən/","реакция","😮"],["conflict","/ˈkɒnflɪkt/","конфликт","⚡"],["resolve","/rɪˈzɒlv/","разрешать проблему","✅"],["audience","/ˈɔːdiəns/","аудитория, зрители","👥"],["visual","/ˈvɪʒuəl/","визуальный образ","🖼️"],["narrator","/nəˈreɪtə/","рассказчик","🎙️"],["pace","/peɪs/","темп","⏱️"],["atmosphere","/ˈætməsfɪə/","атмосфера","🌌"]
+  ]
+} as const;
+
+export const november30Resources = {
+  zh: [
+    ["Mandarin The Wild HSK Worksheets","Легально доступные материалы CC BY-SA: листы HSK 2 для письма, карточки, кроссворды, диктанты и аудиоключи.","https://mandarinthewild.com/teachers","Письмо + печать"],
+    ["SayMei HSK 2 Dictation","15 бесплатных наборов диктантов HSK 2 по десять слов с аудио, пиньинем и ответами.","https://www.saymei.app/resources/downloads/chinese-dictation-worksheets-hsk-2","Аудио + письмо"],
+    ["Bean Bean Picture Match","Бесплатная игра без регистрации: выбрать по картинке правильный иероглиф или пиньинь и прослушать слово.","https://beanbeanchinese.com/assets/tools/picture-match/index.html","Картинки + аудио"],
+    ["Vision Chinese Games","Большая коллекция визуальных игр: пары, компоненты иероглифов, тоны, порядок слов и загружаемые картинки.","https://visionchinese.com/learningresources/gamestools/","Игры + сопоставление"],
+    ["Chinese In Flow","Бесплатная быстрая игра на сопоставление иероглифов HSK с пиньинем, переводом или аудио.","https://www.chineseinflow.com/","Слова + аудио"]
+  ],
+  en: [
+    ["EnglishGo B1","Бесплатные истории, аудирование, шэдоуинг, диктанты и задания с картинками без регистрации.","https://www.englishgo.ai/learn/en/index.html","Интерактив + аудио"],
+    ["The Reading Corner B1","Бесплатные адаптированные книги B1 с синхронным аудио, подсветкой текста и словарём по нажатию.","https://readingcorner.uk/graded-readers","Книги + аудио"],
+    ["Linguapress Intermediate","Более 350 бесплатных материалов: тексты B1–B2, аудио, интерактивные упражнения и листы для печати.","https://linguapress.com/","Чтение + задания"],
+    ["ESL Reading Classics","Классические истории уровня A2–B1 с иллюстрациями, аудио, видео и свободными учебными листами.","https://www.eslreading.org/","Книги + картинки"],
+    ["Miramax Official Clips","Официальные фрагменты известных фильмов, трейлеры, интервью и материалы со съёмок.","https://www.youtube.com/@miramax","Кино"]
+  ]
+} as const;
+
+export const november30Tasks = {
+  zh: ["Сыграй три раунда Bean Bean: сначала по иероглифам, затем по пиньиню, и выпиши пять ошибок.","Прослушай один набор SayMei дважды: сначала запиши пиньинь, затем иероглифы.","В Chinese In Flow соедини десять слов с аудио и повтори каждое, копируя тон.","Собери в Vision Chinese игру-пары из восьми слов: иероглиф — картинка или перевод.","Распечатай один лист Mandarin The Wild и обведи каждый знак, проговаривая его вслух.","Посмотри короткую сцену без субтитров и составь карту: 角色 — 动作 — 台词 — 结尾."],
+  en: ["Complete one EnglishGo picture-listening task and explain why each image matches the audio.","Read and listen to a B1 chapter in The Reading Corner, then arrange six events in order.","Choose a Linguapress text and match five headings or pictures to its paragraphs.","Turn an ESL Reading story into a six-frame comic with one line of dialogue per frame.","Watch a Miramax clip without subtitles and note the setting, conflict and three visual clues.","Replay the clip with subtitles, correct your notes and record a one-minute plot summary."]
+} as const;
+
+export const catalogUpdated = "30 ноября 2026";
 
 export const extraWords = {
-  zh: [...baseExtraWords.zh, ...weeklyWords.zh, ...octoberWords.zh, ...october12Words.zh, ...october19Words.zh, ...october26Words.zh, ...november2Words.zh, ...november9Words.zh, ...november23Words.zh],
-  en: [...baseExtraWords.en, ...weeklyWords.en, ...octoberWords.en, ...october12Words.en, ...october19Words.en, ...october26Words.en, ...november2Words.en, ...november9Words.en, ...november23Words.en]
+  zh: [...baseExtraWords.zh, ...weeklyWords.zh, ...octoberWords.zh, ...october12Words.zh, ...october19Words.zh, ...october26Words.zh, ...november2Words.zh, ...november9Words.zh, ...november23Words.zh, ...november30Words.zh],
+  en: [...baseExtraWords.en, ...weeklyWords.en, ...octoberWords.en, ...october12Words.en, ...october19Words.en, ...october26Words.en, ...november2Words.en, ...november9Words.en, ...november23Words.en, ...november30Words.en]
 } as const;
 
 export const resourceCatalog = {
-  zh: [...baseResourceCatalog.zh, ...weeklyResources.zh, ...octoberResources.zh, ...october12Resources.zh, ...october19Resources.zh, ...october26Resources.zh, ...november2Resources.zh, ...november9Resources.zh, ...november23Resources.zh],
-  en: [...baseResourceCatalog.en, ...weeklyResources.en, ...octoberResources.en, ...october12Resources.en, ...october19Resources.en, ...october26Resources.en, ...november2Resources.en, ...november9Resources.en, ...november23Resources.en]
+  zh: [...baseResourceCatalog.zh, ...weeklyResources.zh, ...octoberResources.zh, ...october12Resources.zh, ...october19Resources.zh, ...october26Resources.zh, ...november2Resources.zh, ...november9Resources.zh, ...november23Resources.zh, ...november30Resources.zh],
+  en: [...baseResourceCatalog.en, ...weeklyResources.en, ...octoberResources.en, ...october12Resources.en, ...october19Resources.en, ...october26Resources.en, ...november2Resources.en, ...november9Resources.en, ...november23Resources.en, ...november30Resources.en]
 } as const;
 
 export const rotatingTasks = {
-  zh: [...baseRotatingTasks.zh, ...weeklyTasks.zh, ...octoberTasks.zh, ...october12Tasks.zh, ...october19Tasks.zh, ...october26Tasks.zh, ...november2Tasks.zh, ...november9Tasks.zh, ...november23Tasks.zh],
-  en: [...baseRotatingTasks.en, ...weeklyTasks.en, ...octoberTasks.en, ...october12Tasks.en, ...october19Tasks.en, ...october26Tasks.en, ...november2Tasks.en, ...november9Tasks.en, ...november23Tasks.en]
+  zh: [...baseRotatingTasks.zh, ...weeklyTasks.zh, ...octoberTasks.zh, ...october12Tasks.zh, ...october19Tasks.zh, ...october26Tasks.zh, ...november2Tasks.zh, ...november9Tasks.zh, ...november23Tasks.zh, ...november30Tasks.zh],
+  en: [...baseRotatingTasks.en, ...weeklyTasks.en, ...octoberTasks.en, ...october12Tasks.en, ...october19Tasks.en, ...october26Tasks.en, ...november2Tasks.en, ...november9Tasks.en, ...november23Tasks.en, ...november30Tasks.en]
 } as const;
