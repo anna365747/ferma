@@ -80,6 +80,13 @@ export const dailyCards = {
     ,["猜测", "cāicè", "предполагать, догадка", "先看画面，再猜测结尾。", "🔮"]
     ,["情节", "qíngjié", "сюжет", "这个电影的情节很有意思。", "🎞️"]
     ,["主题", "zhǔtí", "тема", "这篇故事的主题是什么？", "🎯"]
+    ,["冬天", "dōngtiān", "зима", "冬天北京常常很冷。", "❄️"]
+    ,["雪", "xuě", "снег", "孩子们在雪里玩。", "🌨️"]
+    ,["暖和", "nuǎnhuo", "тёплый", "这个房间很暖和。", "🧣"]
+    ,["礼物", "lǐwù", "подарок", "我给朋友准备了一个礼物。", "🎁"]
+    ,["节日", "jiérì", "праздник", "你最喜欢什么节日？", "🎉"]
+    ,["邀请", "yāoqǐng", "приглашать", "她邀请我们去她家。", "💌"]
+    ,["庆祝", "qìngzhù", "праздновать", "我们一起庆祝新年。", "🥳"]
   ],
   en: [
     ["worthwhile", "/ˌwɜːθˈwaɪl/", "стоящий усилий", "Learning a language is worthwhile.", "🌱"],
@@ -160,6 +167,13 @@ export const dailyCards = {
     ,["resolve", "/rɪˈzɒlv/", "разрешать проблему", "The characters resolve the problem together.", "✅"]
     ,["audience", "/ˈɔːdiəns/", "аудитория, зрители", "The scene surprises the audience.", "👥"]
     ,["visual", "/ˈvɪʒuəl/", "визуальный образ", "Use one visual for each new word.", "🖼️"]
+    ,["celebration", "/ˌselɪˈbreɪʃən/", "празднование", "The celebration begins in the evening.", "🎉"]
+    ,["decorate", "/ˈdekəreɪt/", "украшать", "We decorate the room with lights.", "✨"]
+    ,["invitation", "/ˌɪnvɪˈteɪʃən/", "приглашение", "She sent an invitation to her friends.", "💌"]
+    ,["gathering", "/ˈɡæðərɪŋ/", "встреча, собрание", "Our family gathering was cheerful.", "👥"]
+    ,["tradition", "/trəˈdɪʃən/", "традиция", "This tradition is important to our family.", "🕯️"]
+    ,["cheerful", "/ˈtʃɪəfəl/", "весёлый", "The music creates a cheerful atmosphere.", "😊"]
+    ,["memorable", "/ˈmemərəbəl/", "запоминающийся", "It was a memorable winter evening.", "📸"]
   ]
 } as const;
 
@@ -504,19 +518,50 @@ export const november30Tasks = {
   en: ["Complete one EnglishGo picture-listening task and explain why each image matches the audio.","Read and listen to a B1 chapter in The Reading Corner, then arrange six events in order.","Choose a Linguapress text and match five headings or pictures to its paragraphs.","Turn an ESL Reading story into a six-frame comic with one line of dialogue per frame.","Watch a Miramax clip without subtitles and note the setting, conflict and three visual clues.","Replay the clip with subtitles, correct your notes and record a one-minute plot summary."]
 } as const;
 
-export const catalogUpdated = "30 ноября 2026";
+export const december7Words = {
+  zh: [
+    ["冬天","dōngtiān","зима","❄️"],["雪","xuě","снег","🌨️"],["暖和","nuǎnhuo","тёплый","🧣"],["礼物","lǐwù","подарок","🎁"],["节日","jiérì","праздник","🎉"],["邀请","yāoqǐng","приглашать","💌"],["庆祝","qìngzhù","праздновать","🥳"],["愿望","yuànwàng","желание","⭐"],["装饰","zhuāngshì","украшать; украшение","✨"],["假期","jiàqī","каникулы, отпуск","🗓️"]
+  ],
+  en: [
+    ["celebration","/ˌselɪˈbreɪʃən/","празднование","🎉"],["decorate","/ˈdekəreɪt/","украшать","✨"],["invitation","/ˌɪnvɪˈteɪʃən/","приглашение","💌"],["gathering","/ˈɡæðərɪŋ/","встреча, собрание","👥"],["tradition","/trəˈdɪʃən/","традиция","🕯️"],["cheerful","/ˈtʃɪəfəl/","весёлый","😊"],["memorable","/ˈmemərəbəl/","запоминающийся","📸"],["exchange","/ɪksˈtʃeɪndʒ/","обмениваться; обмен","🔄"],["volunteer","/ˌvɒlənˈtɪə/","волонтёр; помогать добровольно","🤝"],["resolution","/ˌrezəˈluːʃən/","решение, обещание себе","🎯"]
+  ]
+} as const;
+
+export const december7Resources = {
+  zh: [
+    ["EachTone HSK 1–2 Escape Room","Бесплатная интерактивная история-квест HSK 1–2, игры по картинкам, мини-фильмы и задания на произношение.","https://eachtone.com/resources","Квест + видео"],
+    ["HSK Studio: истории HSK 2","10 бесплатных историй HSK 2 с пиньинем, озвучкой на трёх скоростях, переводом и вопросами.","https://hsk.fulinlabs.com/stories/hsk-2","Истории + аудио"],
+    ["Scan Chinese HSK 2 Stories","Пять бесплатных рассказов HSK 2: можно скрывать пиньинь и перевод, слушать по предложениям и печатать.","https://scanchinese.com/stories/hsk2","Чтение + печать"],
+    ["决定 — иллюстрированная книга","Бесплатная китайская книга с картинками из Global Storybooks, опубликованная по лицензии CC BY 4.0.","https://www.pagineapp.com/explore/book/story-0027-zh","Книга + картинки"],
+    ["HSK Read: аудиорассказы","Актуальное сравнение восьми бесплатных библиотек градуированных китайских историй с аудио.","https://hskread.com/blog/free-chinese-graded-stories-with-audio","Навигатор по книгам"]
+  ],
+  en: [
+    ["ListEnglish B1 Listening","Новые бесплатные аудиозадания B1 с PDF, ответами и материалами для самостоятельной работы.","https://listenglish.com/listening-pdf/b1/","Аудио + PDF"],
+    ["Sprk B1 Listening","Более 100 бесплатных упражнений B1 на основе коротких видео и аудиозаписей для взрослых и подростков.","https://sprk.is/b1/listening","Видео + аудио"],
+    ["English Check Exercises","Интерактивные задания A1–B2: картинки, видео, диктант, пары, диалоги и письменные упражнения.","https://english-check.com/exercises","Интерактив"],
+    ["Nolli Story Library","Бесплатные классические книги B1, включая Treasure Island и Sherlock Holmes, с чтением, аудио и практикой речи.","https://www.nollik.com/en/library","Книги + аудио"],
+    ["LionsgateTV Official","Официальный канал с полными эпизодами, известными сценами и фрагментами сериалов Lionsgate.","https://www.youtube.com/@LionsgateTV","Сериалы"]
+  ]
+} as const;
+
+export const december7Tasks = {
+  zh: ["Пройди квест EachTone HSK 1–2 и нарисуй карту: место — предмет — подсказка — решение.","Послушай историю HSK Studio на 0,75× и соедини шесть реплик с персонажами.","Прочитай рассказ Scan Chinese сначала с пиньинем, затем без него и отметь пять трудных слов.","Открой иллюстрированную книгу 决定 и расставь шесть картинок по порядку событий.","Сделай зимнее лото из восьми карточек: 冬天、雪、暖和、礼物、节日 и ещё три слова.","Запиши рассказ о празднике в шести предложениях, используя 邀请、庆祝、愿望 и 最后."],
+  en: ["Complete one ListEnglish B1 worksheet, then draw a symbol beside every corrected answer.","Choose a Sprk video and match six statements to the speakers or scenes.","Do the English Check picture-description task and record a 60-second answer.","Read and listen to one Nolli B1 chapter, then create a six-frame visual summary.","Watch a LionsgateTV scene without subtitles and identify the setting, conflict and reaction.","Replay the scene, write five missing lines or details and give it an alternative ending."]
+} as const;
+
+export const catalogUpdated = "7 декабря 2026";
 
 export const extraWords = {
-  zh: [...baseExtraWords.zh, ...weeklyWords.zh, ...octoberWords.zh, ...october12Words.zh, ...october19Words.zh, ...october26Words.zh, ...november2Words.zh, ...november9Words.zh, ...november23Words.zh, ...november30Words.zh],
-  en: [...baseExtraWords.en, ...weeklyWords.en, ...octoberWords.en, ...october12Words.en, ...october19Words.en, ...october26Words.en, ...november2Words.en, ...november9Words.en, ...november23Words.en, ...november30Words.en]
+  zh: [...baseExtraWords.zh, ...weeklyWords.zh, ...octoberWords.zh, ...october12Words.zh, ...october19Words.zh, ...october26Words.zh, ...november2Words.zh, ...november9Words.zh, ...november23Words.zh, ...november30Words.zh, ...december7Words.zh],
+  en: [...baseExtraWords.en, ...weeklyWords.en, ...octoberWords.en, ...october12Words.en, ...october19Words.en, ...october26Words.en, ...november2Words.en, ...november9Words.en, ...november23Words.en, ...november30Words.en, ...december7Words.en]
 } as const;
 
 export const resourceCatalog = {
-  zh: [...baseResourceCatalog.zh, ...weeklyResources.zh, ...octoberResources.zh, ...october12Resources.zh, ...october19Resources.zh, ...october26Resources.zh, ...november2Resources.zh, ...november9Resources.zh, ...november23Resources.zh, ...november30Resources.zh],
-  en: [...baseResourceCatalog.en, ...weeklyResources.en, ...octoberResources.en, ...october12Resources.en, ...october19Resources.en, ...october26Resources.en, ...november2Resources.en, ...november9Resources.en, ...november23Resources.en, ...november30Resources.en]
+  zh: [...baseResourceCatalog.zh, ...weeklyResources.zh, ...octoberResources.zh, ...october12Resources.zh, ...october19Resources.zh, ...october26Resources.zh, ...november2Resources.zh, ...november9Resources.zh, ...november23Resources.zh, ...november30Resources.zh, ...december7Resources.zh],
+  en: [...baseResourceCatalog.en, ...weeklyResources.en, ...octoberResources.en, ...october12Resources.en, ...october19Resources.en, ...october26Resources.en, ...november2Resources.en, ...november9Resources.en, ...november23Resources.en, ...november30Resources.en, ...december7Resources.en]
 } as const;
 
 export const rotatingTasks = {
-  zh: [...baseRotatingTasks.zh, ...weeklyTasks.zh, ...octoberTasks.zh, ...october12Tasks.zh, ...october19Tasks.zh, ...october26Tasks.zh, ...november2Tasks.zh, ...november9Tasks.zh, ...november23Tasks.zh, ...november30Tasks.zh],
-  en: [...baseRotatingTasks.en, ...weeklyTasks.en, ...octoberTasks.en, ...october12Tasks.en, ...october19Tasks.en, ...october26Tasks.en, ...november2Tasks.en, ...november9Tasks.en, ...november23Tasks.en, ...november30Tasks.en]
+  zh: [...baseRotatingTasks.zh, ...weeklyTasks.zh, ...octoberTasks.zh, ...october12Tasks.zh, ...october19Tasks.zh, ...october26Tasks.zh, ...november2Tasks.zh, ...november9Tasks.zh, ...november23Tasks.zh, ...november30Tasks.zh, ...december7Tasks.zh],
+  en: [...baseRotatingTasks.en, ...weeklyTasks.en, ...octoberTasks.en, ...october12Tasks.en, ...october19Tasks.en, ...october26Tasks.en, ...november2Tasks.en, ...november9Tasks.en, ...november23Tasks.en, ...november30Tasks.en, ...december7Tasks.en]
 } as const;
