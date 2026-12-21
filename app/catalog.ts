@@ -94,6 +94,13 @@ export const dailyCards = {
     ,["发音", "fāyīn", "произношение", "她的中文发音很清楚。", "🗣️"]
     ,["笔画", "bǐhuà", "черта иероглифа", "请按正确的笔画顺序写。", "✍️"]
     ,["朗读", "lǎngdú", "читать вслух", "请朗读这一段课文。", "🎙️"]
+    ,["回顾", "huígù", "оглядываться назад; подводить итоги", "我们一起回顾今年学过的内容。", "🗓️"]
+    ,["收获", "shōuhuò", "результат, приобретённый опыт", "今年学习中文，我有很多收获。", "🌾"]
+    ,["改善", "gǎishàn", "улучшать", "每天听十分钟可以改善发音。", "📈"]
+    ,["挑战", "tiǎozhàn", "вызов; испытание", "听懂这段对话是一个小挑战。", "🧗"]
+    ,["成功", "chénggōng", "успех; успешно", "她成功地完成了今天的任务。", "🏆"]
+    ,["失败", "shībài", "неудача; потерпеть неудачу", "失败以后，我再试一次。", "🔁"]
+    ,["期待", "qīdài", "ждать с нетерпением", "我期待明年读更多中文故事。", "✨"]
   ],
   en: [
     ["worthwhile", "/ˌwɜːθˈwaɪl/", "стоящий усилий", "Learning a language is worthwhile.", "🌱"],
@@ -188,6 +195,13 @@ export const dailyCards = {
     ,["revise", "/rɪˈvaɪz/", "повторять; исправлять", "Revise the paragraph after the feedback.", "🔄"]
     ,["feedback", "/ˈfiːdbæk/", "обратная связь", "The exercise gives instant feedback.", "💬"]
     ,["worksheet", "/ˈwɜːkʃiːt/", "рабочий лист", "Complete the worksheet while you listen.", "📝"]
+    ,["milestone", "/ˈmaɪlstəʊn/", "важный этап", "Finishing a graded reader was an important milestone.", "🏁"]
+    ,["setback", "/ˈsetbæk/", "временная неудача", "One difficult test is only a setback.", "🪜"]
+    ,["overcome", "/ˌəʊvəˈkʌm/", "преодолевать", "She overcame her fear of speaking.", "🧗"]
+    ,["accomplish", "/əˈkʌmplɪʃ/", "выполнять, достигать", "I accomplished my weekly study goal.", "✅"]
+    ,["insight", "/ˈɪnsaɪt/", "ценное понимание, вывод", "The journal gave me a useful insight.", "💡"]
+    ,["priority", "/praɪˈɒrəti/", "приоритет", "Listening will be my main priority next month.", "⭐"]
+    ,["commitment", "/kəˈmɪtmənt/", "обязательство, приверженность", "Daily practice requires commitment.", "🤝"]
   ]
 } as const;
 
@@ -594,19 +608,52 @@ export const december14Tasks = {
   en: ["Read and listen to one Yak Yacker B1 story, then match six captions to events.","Complete a LingLea worksheet and revise two answers after checking the key.","Choose a Listen-IQ film or TV clip and note five details before opening the transcript.","Use Cambridge Veritas Photo Mode to give a one-minute description and record it.","Watch an NBC scene without subtitles and draw a relationship map for the characters.","Replay the scene, add six captions and summarise the conflict in 100 words."]
 } as const;
 
-export const catalogUpdated = "14 декабря 2026";
+
+const december21Words = {
+  zh: [
+    ["回顾","huígù","оглядываться назад; подводить итоги","🗓️"],["收获","shōuhuò","результат, приобретённый опыт","🌾"],["改善","gǎishàn","улучшать","📈"],["挑战","tiǎozhàn","вызов; испытание","🧗"],["成功","chénggōng","успех; успешно","🏆"],["失败","shībài","неудача; потерпеть неудачу","🔁"],["期待","qīdài","ждать с нетерпением","✨"],["改变","gǎibiàn","изменять; изменение","🔄"],["达到","dádào","достигать","🎯"],["阶段","jiēduàn","этап, стадия","🪜"]
+  ],
+  en: [
+    ["milestone","/ˈmaɪlstəʊn/","важный этап","🏁"],["setback","/ˈsetbæk/","временная неудача","🪜"],["overcome","/ˌəʊvəˈkʌm/","преодолевать","🧗"],["accomplish","/əˈkʌmplɪʃ/","выполнять, достигать","✅"],["insight","/ˈɪnsaɪt/","ценное понимание, вывод","💡"],["priority","/praɪˈɒrəti/","приоритет","⭐"],["commitment","/kəˈmɪtmənt/","обязательство, приверженность","🤝"],["review","/rɪˈvjuː/","обзор; повторять","🔎"],["progress","/ˈprəʊɡres/","прогресс","📈"],["resilience","/rɪˈzɪliəns/","устойчивость, умение восстанавливаться","🌱"]
+  ]
+} as const;
+
+export const december21Resources = {
+  zh: [
+    ["KanChinese","Короткие видео с пиньинем, переводом и бесплатными ежедневными клипами; удобно тренировать слух по сценам.","https://www.kanchinese.app/","Видео + игры"],
+    ["HSK Read — audio","Бесплатные градуированные тексты HSK 2 с аудио, пиньинем и переводом; часть функций требует бесплатный аккаунт.","https://hskread.com/chinese-reading/with-audio","Книги + аудио"],
+    ["CLI HSK 2 Stories","Десять градуированных рассказов HSK 2 с аудио, пиньинем, переводом и вопросами по содержанию.","https://studycli.org/category/hsk-2/","Рассказы + аудио"],
+    ["Pinyora HSK 2","26 бесплатных историй HSK 2 с пиньинем, английским переводом и озвучкой.","https://pinyora.com/stories/hsk-2/","Чтение + аудио"],
+    ["HSK Guide Stories 2","Короткие истории уровня HSK 2 с аудио, пиньинем, переводом и словарными подсказками.","https://www.hsk.guide/stories?level=hsk-level-2","Истории + аудио"]
+  ],
+  en: [
+    ["Festive B1–B2 Audio Library","Бесплатные иллюстрированные рабочие тетради о Рождестве и Новом годе с аудио и ответами.","https://www.englishcentercarrara.com/en/post/christmas-new-year-audio-library","Учебник + аудио"],
+    ["123 Listening","28 бесплатных тем: MP3 и по восемь листов с выбором картинки, сопоставлением и письмом; без регистрации.","https://www.123listening.com/freeaudio.php","Аудио + картинки"],
+    ["LearnEnglish Teens B1 Writing","Бесплатные образцы блогов, писем, эссе и рассказов уровня B1 с подготовкой и интерактивными упражнениями.","https://learnenglishteens.britishcouncil.org/skills/writing/b1-writing","Письмо + задания"],
+    ["Classic Stories Retold","Бесплатные адаптации классики A2–B1, включая Sherlock Holmes и Animal Farm, с иллюстрациями, аудио и листами.","https://eslreading.org/","Книги + аудио"],
+    ["Warner Bros. Entertainment","Официальные фрагменты фильмов и сериалов, включая Friends, Harry Potter, Barbie и Dune.","https://www.youtube.com/@warnerbrosentertainment","Фильмы + сериалы"],
+    ["CBS Official","Официальные фрагменты и яркие сцены известных сериалов CBS: Ghosts, NCIS, Young Sheldon и других.","https://www.youtube.com/@CBS","Сериалы"]
+  ]
+} as const;
+
+export const december21Tasks = {
+  zh: ["Посмотри бесплатный клип KanChinese без пиньиня и соедини шесть услышанных слов с картинками.","Послушай один текст HSK Read дважды, затем расставь пять событий по порядку.","Прочитай рассказ CLI HSK 2 и нарисуй карту персонажей с четырьмя подписями по-китайски.","Выбери историю Pinyora, закрой перевод и отметь цветом знакомые и новые слова.","После аудио HSK Guide запиши пять услышанных фраз и сравни с текстом.","Сделай视觉年终回顾: четыре картинки — четыре предложения с 回顾、收获、挑战、期待."],
+  en: ["Complete one festive B1 worksheet, then check the answer key and explain two corrections.","Use 123 Listening: match ten descriptions to pictures, then write one extra description.","Choose a B1 writing model, match its paragraphs to functions, then write your own version.","Read and listen to a classic story extract, then match five quotations to characters.","Watch a Warner Bros. scene twice and draw a visual map of the setting, conflict and reactions.","Watch an official CBS clip without subtitles, note five visual clues, then write a 100-word scene summary."]
+} as const;
+
+export const catalogUpdated = "21 декабря 2026";
 
 export const extraWords = {
-  zh: [...baseExtraWords.zh, ...weeklyWords.zh, ...octoberWords.zh, ...october12Words.zh, ...october19Words.zh, ...october26Words.zh, ...november2Words.zh, ...november9Words.zh, ...november23Words.zh, ...november30Words.zh, ...december7Words.zh, ...december14Words.zh],
-  en: [...baseExtraWords.en, ...weeklyWords.en, ...octoberWords.en, ...october12Words.en, ...october19Words.en, ...october26Words.en, ...november2Words.en, ...november9Words.en, ...november23Words.en, ...november30Words.en, ...december7Words.en, ...december14Words.en]
+  zh: [...baseExtraWords.zh, ...weeklyWords.zh, ...octoberWords.zh, ...october12Words.zh, ...october19Words.zh, ...october26Words.zh, ...november2Words.zh, ...november9Words.zh, ...november23Words.zh, ...november30Words.zh, ...december7Words.zh, ...december14Words.zh, ...december21Words.zh],
+  en: [...baseExtraWords.en, ...weeklyWords.en, ...octoberWords.en, ...october12Words.en, ...october19Words.en, ...october26Words.en, ...november2Words.en, ...november9Words.en, ...november23Words.en, ...november30Words.en, ...december7Words.en, ...december14Words.en, ...december21Words.en]
 } as const;
 
 export const resourceCatalog = {
-  zh: [...baseResourceCatalog.zh, ...weeklyResources.zh, ...octoberResources.zh, ...october12Resources.zh, ...october19Resources.zh, ...october26Resources.zh, ...november2Resources.zh, ...november9Resources.zh, ...november23Resources.zh, ...november30Resources.zh, ...december7Resources.zh, ...december14Resources.zh],
-  en: [...baseResourceCatalog.en, ...weeklyResources.en, ...octoberResources.en, ...october12Resources.en, ...october19Resources.en, ...october26Resources.en, ...november2Resources.en, ...november9Resources.en, ...november23Resources.en, ...november30Resources.en, ...december7Resources.en, ...december14Resources.en]
+  zh: [...baseResourceCatalog.zh, ...weeklyResources.zh, ...octoberResources.zh, ...october12Resources.zh, ...october19Resources.zh, ...october26Resources.zh, ...november2Resources.zh, ...november9Resources.zh, ...november23Resources.zh, ...november30Resources.zh, ...december7Resources.zh, ...december14Resources.zh, ...december21Resources.zh],
+  en: [...baseResourceCatalog.en, ...weeklyResources.en, ...octoberResources.en, ...october12Resources.en, ...october19Resources.en, ...october26Resources.en, ...november2Resources.en, ...november9Resources.en, ...november23Resources.en, ...november30Resources.en, ...december7Resources.en, ...december14Resources.en, ...december21Resources.en]
 } as const;
 
 export const rotatingTasks = {
-  zh: [...baseRotatingTasks.zh, ...weeklyTasks.zh, ...octoberTasks.zh, ...october12Tasks.zh, ...october19Tasks.zh, ...october26Tasks.zh, ...november2Tasks.zh, ...november9Tasks.zh, ...november23Tasks.zh, ...november30Tasks.zh, ...december7Tasks.zh, ...december14Tasks.zh],
-  en: [...baseRotatingTasks.en, ...weeklyTasks.en, ...octoberTasks.en, ...october12Tasks.en, ...october19Tasks.en, ...october26Tasks.en, ...november2Tasks.en, ...november9Tasks.en, ...november23Tasks.en, ...november30Tasks.en, ...december7Tasks.en, ...december14Tasks.en]
+  zh: [...baseRotatingTasks.zh, ...weeklyTasks.zh, ...octoberTasks.zh, ...october12Tasks.zh, ...october19Tasks.zh, ...october26Tasks.zh, ...november2Tasks.zh, ...november9Tasks.zh, ...november23Tasks.zh, ...november30Tasks.zh, ...december7Tasks.zh, ...december14Tasks.zh, ...december21Tasks.zh],
+  en: [...baseRotatingTasks.en, ...weeklyTasks.en, ...octoberTasks.en, ...october12Tasks.en, ...october19Tasks.en, ...october26Tasks.en, ...november2Tasks.en, ...november9Tasks.en, ...november23Tasks.en, ...november30Tasks.en, ...december7Tasks.en, ...december14Tasks.en, ...december21Tasks.en]
 } as const;
