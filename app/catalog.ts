@@ -101,6 +101,9 @@ export const dailyCards = {
     ,["成功", "chénggōng", "успех; успешно", "她成功地完成了今天的任务。", "🏆"]
     ,["失败", "shībài", "неудача; потерпеть неудачу", "失败以后，我再试一次。", "🔁"]
     ,["期待", "qīdài", "ждать с нетерпением", "我期待明年读更多中文故事。", "✨"]
+    ,["手套","shǒutào","перчатки","我出门的时候戴手套。","🧤"]
+    ,["围巾","wéijīn","шарф","这条围巾很暖和。","🧣"]
+    ,["热水","rèshuǐ","горячая вода","我想喝一杯热水。","♨️"]
   ],
   en: [
     ["worthwhile", "/ˌwɜːθˈwaɪl/", "стоящий усилий", "Learning a language is worthwhile.", "🌱"],
@@ -202,6 +205,9 @@ export const dailyCards = {
     ,["insight", "/ˈɪnsaɪt/", "ценное понимание, вывод", "The journal gave me a useful insight.", "💡"]
     ,["priority", "/praɪˈɒrəti/", "приоритет", "Listening will be my main priority next month.", "⭐"]
     ,["commitment", "/kəˈmɪtmənt/", "обязательство, приверженность", "Daily practice requires commitment.", "🤝"]
+    ,["slippery","/ˈslɪpəri/","скользкий","The pavement is slippery after the snow.","⚠️"]
+    ,["forecast","/ˈfɔːkɑːst/","прогноз","The forecast says it will snow tonight.","🌨️"]
+    ,["layer","/ˈleɪə/","слой","Wear an extra layer if you go outside.","🧥"]
   ]
 } as const;
 
@@ -641,19 +647,118 @@ export const december21Tasks = {
   en: ["Complete one festive B1 worksheet, then check the answer key and explain two corrections.","Use 123 Listening: match ten descriptions to pictures, then write one extra description.","Choose a B1 writing model, match its paragraphs to functions, then write your own version.","Read and listen to a classic story extract, then match five quotations to characters.","Watch a Warner Bros. scene twice and draw a visual map of the setting, conflict and reactions.","Watch an official CBS clip without subtitles, note five visual clues, then write a 100-word scene summary."]
 } as const;
 
-export const catalogUpdated = "21 декабря 2026";
+const december28Words = {
+  "zh": [
+    [
+      "手套",
+      "shǒutào",
+      "перчатки",
+      "🧤"
+    ],
+    [
+      "围巾",
+      "wéijīn",
+      "шарф",
+      "🧣"
+    ],
+    [
+      "热水",
+      "rèshuǐ",
+      "горячая вода",
+      "♨️"
+    ]
+  ],
+  "en": [
+    [
+      "slippery",
+      "/ˈslɪpəri/",
+      "скользкий",
+      "⚠️"
+    ],
+    [
+      "forecast",
+      "/ˈfɔːkɑːst/",
+      "прогноз",
+      "🌨️"
+    ],
+    [
+      "layer",
+      "/ˈleɪə/",
+      "слой",
+      "🧥"
+    ]
+  ]
+} as const;
+
+const december28Resources = {
+  "zh": [
+    [
+      "HSK Standard Course 2 — BLCUP",
+      "Официальная страница учебника: 15 уроков; аудио по QR-коду на обложке. Полный учебник платный.",
+      "https://www.blcup.com/EnPInfo/index/75",
+      "Учебник + аудио"
+    ],
+    [
+      "秘密花园 — Mandarin Companion",
+      "Открытый отрывок адаптации «Таинственного сада». Чтение чуть сложнее HSK 2; полная книга продаётся отдельно.",
+      "https://mandarincompanion.com/products/the-secret-garden/",
+      "Книга"
+    ],
+    [
+      "HSK Test — выбери картинку",
+      "Демонстрация задания HSK 2: сопоставь услышанную фразу с одной из трёх картинок.",
+      "https://hsktest.io/en/hsk-2/listening/part-1",
+      "Аудио + картинки"
+    ]
+  ],
+  "en": [
+    [
+      "A weather forecast — British Council",
+      "Урок B1: аудиопрогноз погоды, расшифровка и задания на понимание.",
+      "https://learnenglish.britishcouncil.org/free-resources/listening/b1/weather-forecast",
+      "Аудио + задания"
+    ],
+    [
+      "Describe a photo or picture",
+      "Урок British Council с видео и образцом устного описания фотографии.",
+      "https://learnenglishteens.britishcouncil.org/exams/speaking-exams/describe-photo-or-picture",
+      "Видео + картинки"
+    ],
+    [
+      "Ratatouille — Pixar",
+      "Официальная страница фильма: фрагмент Side By Side в разделе Trailers & Clips.",
+      "https://www.pixar.com/ratatouille",
+      "Кино"
+    ]
+  ]
+} as const;
+
+const december28Tasks = {
+  "zh": [
+    "Соедини 🧣, ♨️ и 🧤 со словами 手套, 围巾 и 热水. Проверь себя по карточкам словаря и назови каждую картинку вслух.",
+    "Открой HSK Test: опиши три картинки по-китайски, затем прослушай фразу и выбери подходящую.",
+    "Прочитай начало «Таинственного сада» и нарисуй дом по описанию: подпиши 房间、花园、树."
+  ],
+  "en": [
+    "Listen to the British Council forecast and match each place you hear with a weather symbol: ☀️, 🌧️, 🌨️ or 🌫️. Check the transcript.",
+    "Watch Side By Side on Pixar’s Ratatouille page. Pause at three different frames and write a caption for each using a different action verb.",
+    "Choose a winter photo. Describe its foreground and background, then record three pieces of advice using slippery, forecast and layer."
+  ]
+} as const;
+
+export const catalogUpdated = "28 декабря 2026";
 
 export const extraWords = {
-  zh: [...baseExtraWords.zh, ...weeklyWords.zh, ...octoberWords.zh, ...october12Words.zh, ...october19Words.zh, ...october26Words.zh, ...november2Words.zh, ...november9Words.zh, ...november23Words.zh, ...november30Words.zh, ...december7Words.zh, ...december14Words.zh, ...december21Words.zh],
-  en: [...baseExtraWords.en, ...weeklyWords.en, ...octoberWords.en, ...october12Words.en, ...october19Words.en, ...october26Words.en, ...november2Words.en, ...november9Words.en, ...november23Words.en, ...november30Words.en, ...december7Words.en, ...december14Words.en, ...december21Words.en]
+  zh: [...baseExtraWords.zh, ...weeklyWords.zh, ...octoberWords.zh, ...october12Words.zh, ...october19Words.zh, ...october26Words.zh, ...november2Words.zh, ...november9Words.zh, ...november23Words.zh, ...november30Words.zh, ...december7Words.zh, ...december14Words.zh, ...december21Words.zh, ...december28Words.zh],
+  en: [...baseExtraWords.en, ...weeklyWords.en, ...octoberWords.en, ...october12Words.en, ...october19Words.en, ...october26Words.en, ...november2Words.en, ...november9Words.en, ...november23Words.en, ...november30Words.en, ...december7Words.en, ...december14Words.en, ...december21Words.en, ...december28Words.en]
 } as const;
 
 export const resourceCatalog = {
-  zh: [...baseResourceCatalog.zh, ...weeklyResources.zh, ...octoberResources.zh, ...october12Resources.zh, ...october19Resources.zh, ...october26Resources.zh, ...november2Resources.zh, ...november9Resources.zh, ...november23Resources.zh, ...november30Resources.zh, ...december7Resources.zh, ...december14Resources.zh, ...december21Resources.zh],
-  en: [...baseResourceCatalog.en, ...weeklyResources.en, ...octoberResources.en, ...october12Resources.en, ...october19Resources.en, ...october26Resources.en, ...november2Resources.en, ...november9Resources.en, ...november23Resources.en, ...november30Resources.en, ...december7Resources.en, ...december14Resources.en, ...december21Resources.en]
+  zh: [...baseResourceCatalog.zh, ...weeklyResources.zh, ...octoberResources.zh, ...october12Resources.zh, ...october19Resources.zh, ...october26Resources.zh, ...november2Resources.zh, ...november9Resources.zh, ...november23Resources.zh, ...november30Resources.zh, ...december7Resources.zh, ...december14Resources.zh, ...december21Resources.zh, ...december28Resources.zh],
+  en: [...baseResourceCatalog.en, ...weeklyResources.en, ...octoberResources.en, ...october12Resources.en, ...october19Resources.en, ...october26Resources.en, ...november2Resources.en, ...november9Resources.en, ...november23Resources.en, ...november30Resources.en, ...december7Resources.en, ...december14Resources.en, ...december21Resources.en, ...december28Resources.en]
 } as const;
 
 export const rotatingTasks = {
-  zh: [...baseRotatingTasks.zh, ...weeklyTasks.zh, ...octoberTasks.zh, ...october12Tasks.zh, ...october19Tasks.zh, ...october26Tasks.zh, ...november2Tasks.zh, ...november9Tasks.zh, ...november23Tasks.zh, ...november30Tasks.zh, ...december7Tasks.zh, ...december14Tasks.zh, ...december21Tasks.zh],
-  en: [...baseRotatingTasks.en, ...weeklyTasks.en, ...octoberTasks.en, ...october12Tasks.en, ...october19Tasks.en, ...october26Tasks.en, ...november2Tasks.en, ...november9Tasks.en, ...november23Tasks.en, ...november30Tasks.en, ...december7Tasks.en, ...december14Tasks.en, ...december21Tasks.en]
+  zh: [...baseRotatingTasks.zh, ...weeklyTasks.zh, ...octoberTasks.zh, ...october12Tasks.zh, ...october19Tasks.zh, ...october26Tasks.zh, ...november2Tasks.zh, ...november9Tasks.zh, ...november23Tasks.zh, ...november30Tasks.zh, ...december7Tasks.zh, ...december14Tasks.zh, ...december21Tasks.zh, ...december28Tasks.zh],
+  en: [...baseRotatingTasks.en, ...weeklyTasks.en, ...octoberTasks.en, ...october12Tasks.en, ...october19Tasks.en, ...october26Tasks.en, ...november2Tasks.en, ...november9Tasks.en, ...november23Tasks.en, ...november30Tasks.en, ...december7Tasks.en, ...december14Tasks.en, ...december21Tasks.en, ...december28Tasks.en]
 } as const;
